@@ -1,0 +1,15 @@
+[{
+ "name": "YB26C",
+ "modelSeeds": [
+  "990821357"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFCTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN",
+    "count": 1
+   }
+  }
+ ]
+}
+]

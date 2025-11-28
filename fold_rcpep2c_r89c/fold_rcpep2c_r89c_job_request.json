@@ -1,0 +1,15 @@
+[{
+ "name": "RCpep2C R89C",
+ "modelSeeds": [
+  "746574026"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKCGIVEQCCTSICSLYQLENYCN",
+    "count": 1
+   }
+  }
+ ]
+}
+]
