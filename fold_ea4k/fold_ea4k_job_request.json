@@ -1,0 +1,15 @@
+[{
+ "name": "EA4K",
+ "modelSeeds": [
+  "1993848714"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVKQCCTSICSLYQLENYCN",
+    "count": 1
+   }
+  }
+ ]
+}
+]

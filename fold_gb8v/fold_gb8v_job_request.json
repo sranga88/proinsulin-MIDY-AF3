@@ -1,0 +1,15 @@
+[{
+ "name": "GB8V",
+ "modelSeeds": [
+  "968942912"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCVSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN",
+    "count": 1
+   }
+  }
+ ]
+}
+]

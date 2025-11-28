@@ -1,0 +1,15 @@
+[{
+ "name": "LA16P",
+ "modelSeeds": [
+  "1466418328"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQPENYCN",
+    "count": 1
+   }
+  }
+ ]
+}
+]

@@ -1,0 +1,15 @@
+[{
+ "name": "H B5 D",
+ "modelSeeds": [
+  "1633784667"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MALWMRLLPLLALLALWGPDPAAAFVNQDLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN",
+    "count": 1
+   }
+  }
+ ]
+}
+]
